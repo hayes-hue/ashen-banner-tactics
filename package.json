@@ -1,0 +1,1 @@
+{"description":"Ashen Banner — a turn-based tactics game in two chapters: initiative turn order, weapon triangle, terrain, forecasts and a keep to storm. For the make.fun turn-based tactics bounty.","license":"MIT","name":"ashen-banner-tactics","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
